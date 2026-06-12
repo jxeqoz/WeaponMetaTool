@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+*.cache
+_smoke_*/
+_weapon_meta_tool_backups/
